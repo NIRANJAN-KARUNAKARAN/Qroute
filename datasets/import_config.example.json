@@ -1,0 +1,8 @@
+{
+  "column_map": {"<your road id column>": "road_id", "<your time column>": "timestamp", "<your speed column>": "average_speed"},
+  "speed_unit": "kmh",
+  "travel_time_unit": "s",
+  "timezone": "Asia/Kolkata",
+  "dayfirst": false,
+  "data_source": "<publisher, dataset name, URL, licence>"
+}
